@@ -53,7 +53,7 @@ A recap of a book without spoiling the sequel.
 <img src="powerlessseries.jpg" width="200" align="right">
 
 - [Powerless](powerless.html)
-- [Reckless] (reckless.html)
+- [Reckless](reckless.html)
 
 <div shift="clear: both;"></div>
 
