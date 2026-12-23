@@ -47,7 +47,7 @@ A recap of a book without spoiling the sequel.
 - [A Good Girls Guide To Murder](agoodgirlsguidetomurder.html)
 - Good Girl, Bad Blood (coming soon)
 
-<div shift="clear: both;"></div>
+<div style="clear: both;"></div>
 
 ### The Powerless Series
 <img src="powerlessseries.jpg" width="200" align="right">
